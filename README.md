@@ -7,4 +7,4 @@ LiveProbe is a free website health checker, launch readiness scanner and continu
 - Website: [liveprobe.io](https://liveprobe.io/?utm_source=github&utm_medium=profile&utm_campaign=liveprobeio)
 - Contact: [hello@liveprobe.io](mailto:hello@liveprobe.io)
 - Location: Pakistan / Remote
-- Founders: Sikander Ali, Kumbhar, Majid Kumbhar
+- Founders: Sikander Ali Kumbhar and Majid Kumbhar
