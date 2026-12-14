@@ -39,7 +39,7 @@ LiveProbe is a website health checker, launch readiness scanner and uptime monit
 | Crunchbase | [liveprobe](https://www.crunchbase.com/organization/liveprobe) |
 | AlternativeTo | [liveprobe](https://alternativeto.net/software/liveprobe/about/) |
 | SaaSHub | [liveprobe](https://www.saashub.com/liveprobe) |
-| npm | [liveprobe](https://www.npmjs.com/org/liveprobe) |
+| npm | [liveprobe](https://www.npmjs.com/~liveprobe) |
 | GitHub | [liveprobeio](https://github.com/liveprobeio) |
 
 ## Contact
