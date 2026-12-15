@@ -42,6 +42,7 @@ LiveProbe is a website health checker, launch readiness scanner and uptime monit
 | npm | [liveprobe](https://www.npmjs.com/~liveprobe) |
 | GitHub | [liveprobeio](https://github.com/liveprobeio) |
 
+
 ## Contact
 
 - Email: [hello@liveprobe.io](mailto:hello@liveprobe.io)
@@ -54,3 +55,10 @@ LiveProbe is a website health checker, launch readiness scanner and uptime monit
 - [Your SSL certificate expires quietly](https://dev.to/liveprobeio/your-ssl-certificate-expires-quietly-2ek7)
 - [Your OG card is blank and Google can't see you: noindex + social cards](https://dev.to/liveprobeio/your-og-card-is-blank-and-google-cant-see-you-noindex-social-cards-5di8)
 - [LiveProbe on YouTube](https://www.youtube.com/@liveprobeio)
+
+## More profiles
+
+- Facebook: https://www.facebook.com/profile.php?id=61597255366007
+- LinkedIn: https://www.linkedin.com/company/liveprobe/
+
+
