@@ -62,3 +62,7 @@ LiveProbe is a website health checker, launch readiness scanner and uptime monit
 - LinkedIn: https://www.linkedin.com/company/liveprobe/
 
 
+- [Who alerts you when your website breaks?](https://youtube.com/shorts/9zg7grFUMFg)
+- [Why does an expired SSL certificate feel like a jumpscare?](https://youtube.com/shorts/bfIZFKJBgmU)
+- [Why is your uptime dashboard green while your website is broken?](https://youtube.com/shorts/rLwJzuKtGBs)
+- [Free website health check](https://liveprobe.io/?utm_source=github&utm_medium=readme&utm_campaign=silent-website-breaks)
