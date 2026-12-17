@@ -1,3 +1,4 @@
+<img width="1080" height="1920" alt="thumbnail-hook" src="https://github.com/user-attachments/assets/ee05cd84-1abf-4c20-a8d2-54b4e417438b" />
 # LiveProbe
 
 **Catch silent breaks before your users do.**
@@ -66,3 +67,7 @@ LiveProbe is a website health checker, launch readiness scanner and uptime monit
 - [Why does an expired SSL certificate feel like a jumpscare?](https://youtube.com/shorts/bfIZFKJBgmU)
 - [Why is your uptime dashboard green while your website is broken?](https://youtube.com/shorts/rLwJzuKtGBs)
 - [Free website health check](https://liveprobe.io/?utm_source=github&utm_medium=readme&utm_campaign=silent-website-breaks)
+
+- [Your website is up but too slow: why uptime monitoring misses latency spikes](https://dev.to/liveprobeio/your-website-is-up-but-too-slow-why-uptime-monitoring-misses-latency-spikes-202o)
+- [Your site is up. Your customers are leaving.](https://youtube.com/shorts/sDGA-raTGFc)
+- [Free website health check](https://liveprobe.io/?utm_source=github&utm_medium=organic&utm_campaign=latency_spike)
